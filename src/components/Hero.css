@@ -1,0 +1,112 @@
+.hero{
+  background: var(--bg-soft);
+  background-image:
+    radial-gradient(circle, var(--line) 1px, transparent 1px);
+  background-size: 22px 22px;
+  padding: 56px 0;
+  overflow: hidden;
+}
+
+.hero-inner{
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.eyebrow{
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--blue);
+  margin-bottom: 16px;
+}
+
+.hero-title{
+  font-size: clamp(32px, 6vw, 52px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.text-blue{ color: var(--blue); }
+
+.hero-sub{
+  margin-top: 18px;
+  max-width: 480px;
+  font-size: 16px;
+  color: var(--ink-soft);
+}
+
+.hero-actions{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.btn{
+  padding: 13px 26px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.15s ease;
+}
+.btn-primary{
+  background: var(--blue);
+  color: #fff;
+}
+.btn-primary:hover{ background: var(--blue-deep); }
+.btn-outline{
+  border: 1.5px solid var(--ink);
+  color: var(--ink);
+}
+.btn-outline:hover{ background: var(--ink); color: #fff; }
+
+.hero-visual{ width: 100%; }
+.hero-placeholder{
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  border-radius: var(--radius);
+  border: 1.5px dashed var(--line);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+.hero-placeholder small{ font-size: 11px; color: #99A3B3; }
+
+@media (min-width: 992px){
+  .hero{ padding: 88px 0; }
+  .hero-inner{
+    flex-direction: row;
+    align-items: center;
+  }
+  .hero-text{ flex: 1; }
+  .hero-visual{ flex: 1; }
+}
+@media (max-width: 767px){
+  .hero{
+    padding: 32px 0 40px;
+  }
+  .hero-actions{
+    flex-direction: column;
+  }
+  .hero-actions .btn{
+    width: 100%;
+    text-align: center;
+  }
+  .hero-visual{
+    margin-top: 8px;
+  }
+  .hero-placeholder{
+    aspect-ratio: 1 / 1;
+    border-width: 2px;
+    background: var(--bg-soft);
+  }
+}

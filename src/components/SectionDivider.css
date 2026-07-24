@@ -1,0 +1,32 @@
+.section-divider {
+  text-align: center;
+  padding: 70px 20px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.divider-tag {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: #2563eb15;
+  color: #2563eb;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.section-divider h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.section-divider p {
+  max-width: 650px;
+  margin: auto;
+  color: #64748b;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}

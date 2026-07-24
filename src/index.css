@@ -1,0 +1,54 @@
+/* ===== Design Tokens ===== */
+:root{
+  --bg:        #FFFFFF;
+  --bg-soft:   #F5F8FC;
+  --ink:       #0B1324;
+  --ink-soft:  #4B5768;
+  --line:      #E3E8F0;
+
+  --blue:      #1E5EFF;
+  --blue-deep: #143FCC;
+  --cyan:      #22D3EE;
+  --amber:     #FFB020;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body:    'Inter', sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+
+  --container: 1200px;
+  --radius: 14px;
+  --radius-sm: 8px;
+
+  --shadow-soft: 0 8px 24px rgba(11, 19, 36, 0.06);
+--shadow-hover: 0 12px 28px rgba(11, 19, 36, 0.10);
+}
+
+*, *::before, *::after{ box-sizing: border-box; margin:0; padding:0; }
+html{ scroll-behavior: smooth; }
+body{
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+img{ max-width:100%; display:block; }
+a{ text-decoration:none; color:inherit; }
+ul{ list-style:none; }
+button{ font-family:inherit; cursor:pointer; border:none; background:none; }
+h1,h2,h3,h4{ font-family: var(--font-display); line-height:1.15; }
+
+.container{
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+a:focus-visible, button:focus-visible{
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
