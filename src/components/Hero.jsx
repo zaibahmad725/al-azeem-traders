@@ -37,7 +37,7 @@ function Hero() {
         </div>
 
         <div className="hero-visual">
-         <img src={heroImg} alt="LED lights, smart LEDs and Chromebooks" className="hero-image" />
+         <img src={heroupdated} alt="LED lights, smart LEDs and Chromebooks" className="hero-image" />
         </div>
       </div>
     </section>
