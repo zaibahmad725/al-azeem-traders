@@ -16,32 +16,32 @@ const WHATSAPP_NUMBER = '923315866667';
 
 const CATALOG = [
   // LEDs
-  { id: 'acer-monitor-24', name: 'Acer 24" LED Monitor', category: 'LEDs', price: 35000, oldPrice: 38000, accent: 'amber', image: acermonitor },
-  { id: 'hp-monitor', name: 'HP 24" LED Monitor', category: 'LEDs', price: 29999, oldPrice: 32999, accent: 'amber', image: hpled1 },
-  { id: 'hp-monitor-30', name: 'HP 30" LED Monitor', category: 'LEDs', price: 15000, oldPrice: 13500, accent: 'amber', image: hpled1 },
-  { id: 'acer-monitor-30', name: 'Acer 30" LED Monitor', category: 'LEDs', price: 14000, oldPrice: 13500, accent: 'amber', image: acermonitor },
-  { id: 'dell-monitor-24', name: 'Dell 24" LED Monitor', category: 'LEDs', price: 14000, oldPrice: 13500, accent: 'amber', image: dellp2422 },
-  { id: 'dell-monitor-p2419', name: 'Dell P2419 24" LED Monitor', category: 'LEDs', price: 15000, oldPrice: 13500, accent: 'amber', image: dellp2419 },
-  { id: 'lenovo-monitor', name: 'Lenovo LED Monitor', category: 'LEDs', price: 15000, oldPrice: 13500, accent: 'amber', image: lenovoimage },
+  { id: 'acer-monitor-24', name: 'Acer 24" LED Monitor', category: 'LEDs',  accent: 'amber', image: acermonitor },
+  { id: 'hp-monitor', name: 'HP 24" LED Monitor', category: 'LEDs',  accent: 'amber', image: hpled1 },
+  { id: 'hp-monitor-30', name: 'HP 30" LED Monitor', category: 'LEDs',  accent: 'amber', image: hpled1 },
+  { id: 'acer-monitor-30', name: 'Acer 30" LED Monitor', category: 'LEDs',  accent: 'amber', image: acermonitor },
+  { id: 'dell-monitor-24', name: 'Dell 24" LED Monitor', category: 'LEDs',  accent: 'amber', image: dellp2422 },
+  { id: 'dell-monitor-p2419', name: 'Dell P2419 24" LED Monitor', category: 'LEDs',  accent: 'amber', image: dellp2419 },
+  { id: 'lenovo-monitor', name: 'Lenovo LED Monitor', category: 'LEDs',  accent: 'amber', image: lenovoimage },
 
   // Laptops
-  { id: 'hp-laptop-360', name: 'HP 360 Touch', category: 'Laptops', price: 124999, oldPrice: 134999, accent: 'cyan', image: hp360 },
-  { id: 'dell-laptop-lattitude', name: 'Dell Latitude ', category: 'Laptops', price: 99999, oldPrice: 109999, accent: 'cyan', image: delllattitude },
-  { id: 'hp-probook-laptop', name: 'HP ProBook', category: 'Laptops', price: 114999, oldPrice: null, accent: 'cyan', image: hpprobook },
-  { id: 'acer-aspire-laptop', name: 'Acer Aspire', category: 'Laptops', price: 114999, oldPrice: null, accent: 'cyan', image: aceraspire },
-  { id: 'lenovo-thinkpad-laptop', name: 'Lenovo ThinkPad E14', category: 'Laptops', price: 114999, oldPrice: null, accent: 'cyan', image: lenovothinkpad },
+  { id: 'hp-laptop-360', name: 'HP 360 Touch', category: 'Laptops', accent: 'cyan', image: hp360 },
+  { id: 'dell-laptop-lattitude', name: 'Dell Latitude ', category: 'Laptops', accent: 'cyan', image: delllattitude },
+  { id: 'hp-probook-laptop', name: 'HP ProBook', category: 'Laptops', accent: 'cyan', image: hpprobook },
+  { id: 'acer-aspire-laptop', name: 'Acer Aspire', category: 'Laptops', accent: 'cyan', image: aceraspire },
+  { id: 'lenovo-thinkpad-laptop', name: 'Lenovo ThinkPad E14', category: 'Laptops', accent: 'cyan', image: lenovothinkpad },
 
 
   // Chromebooks
-  { id: 'chromebook-11', name: '11.6" Chromebook 4GB/32GB', category: 'Chromebooks', price: 34999, oldPrice: 38999, accent: 'blue', image: chromebook1 },
-  { id: 'chromebook-14', name: '14" Chromebook 8GB/64GB', category: 'Chromebooks', price: 49999, oldPrice: null, accent: 'blue', image: chromebook1 },
+  { id: 'chromebook-11', name: '11.6" Chromebook 4GB/32GB', category: 'Chromebooks', accent: 'blue', image: chromebook1 },
+  { id: 'chromebook-14', name: '14" Chromebook 8GB/64GB', category: 'Chromebooks', accent: 'blue', image: chromebook1 },
 ];
 
 const TABS = ['All', 'LEDs', 'Laptops', 'Chromebooks'];
 
-function formatPKR(n) {
-  return `Rs. ${n.toLocaleString('en-PK')}`;
-}
+// function formatPKR(n) {
+//   return `Rs. ${n.toLocaleString('en-PK')}`;
+// }
 
 function waLink(productName) {
   const msg = `Hi! I'm interested in the ${productName}. Is it available?`;
@@ -133,14 +133,7 @@ function CatalogGrid() {
               <div className="product-body">
                 <span className="product-category">{product.category}</span>
                 <h3>{product.name}</h3>
-
-                <div className="product-price">
-                  <span className="price-now">{formatPKR(product.price)}</span>
-                  {product.oldPrice && (
-                    <span className="price-old">{formatPKR(product.oldPrice)}</span>
-                  )}
-                </div>
-
+                
                 <a
                   href={waLink(product.name)}
                   target="_blank"
