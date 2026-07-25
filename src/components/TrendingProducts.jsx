@@ -13,7 +13,7 @@ const PRODUCTS = [
     category: 'LEDs',
     accent: 'amber',
     badge: 'Best Seller',
-    image: hero1,
+    image: heroupdated,
   },
   {
     id: 'acer-led',
