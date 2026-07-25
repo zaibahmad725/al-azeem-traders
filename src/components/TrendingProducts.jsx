@@ -1,7 +1,7 @@
 import './TrendingProducts.css';
 import lap1 from '../assets/images/lap1.png';
 import chromebook1 from '../assets/images/chromebook1.png';
-import hero1 from '../assets/images/products/hero-1.jpeg';
+import heroupdated from '../assets/images/heroupdated.png';
 import acermonitor from '../assets/images/acer-monitor.png';
 
 const WHATSAPP_NUMBER = '923315866667';
@@ -75,7 +75,7 @@ function TrendingProducts() {
               <div className="product-body">
                 <span className="product-category">{p.category}</span>
                 <h3>{p.name}</h3>
-                
+
                 <a
                   href={waLink(p.name)}
                   target="_blank"
