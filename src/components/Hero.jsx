@@ -1,5 +1,5 @@
 import './Hero.css';
-import heroImg from '../assets/images/products/hero-1.jpeg';
+import heroupdated from '../assets/images/heroupdated.png';
 
 const WHATSAPP_NUMBER = '923315866667'; 
 
