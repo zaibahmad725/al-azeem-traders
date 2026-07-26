@@ -148,7 +148,8 @@
   border-radius: 2px;
 }
 @media (min-width: 992px){
-  .hamburger{ display: none; }
+  .hamburger{ display: none; 
+  }
 }
 
 @media (max-width: 767px) {
@@ -164,6 +165,8 @@
 
     .logo-image{
         height: 50px;
+        transform: scale(1.6);
+        transform-origin: center center;
     }
 }
 
