@@ -6,7 +6,7 @@
   z-index: 40;
   transition: box-shadow 0.2s ease, transform 0.3s ease;
 }
-.site-header::after{
+/* .site-header::after{
   content: '';
   position: absolute;
   bottom: -1px;
@@ -15,7 +15,7 @@
   height: 2px;
   background: linear-gradient(90deg, var(--blue), var(--cyan), var(--amber));
   opacity: 0.6;
-}
+} */
 .site-header.is-scrolled{
   box-shadow: var(--shadow-soft);
 }
@@ -27,9 +27,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding-top: 10px;
-  padding-bottom: 10px;
+  padding: 10px 0;
 }
 
 .logo{
@@ -43,11 +41,11 @@
 }
 
 .logo-image{
-  height: 56px;
-  max-width: 200px;
+  height: 90px;          /* Real height */
   width: auto;
-  object-fit: contain;
   display: block;
+  transform: scale(1.6); /* Looks bigger */
+  transform-origin: left center;
 }
 
 /* .logo-pulse{
@@ -153,12 +151,20 @@
   .hamburger{ display: none; }
 }
 
-@media (max-width: 767px){
-  .header-inner{
-    padding-top: 10px;
-    padding-bottom: 10px;
-    gap: 10px;
-  }
+@media (max-width: 767px) {
+    .header-inner{
+        display: grid;
+        grid-template-columns: 40px 1fr 40px;
+        align-items: center;
+    }
+
+    .logo{
+        justify-self: center;
+    }
+
+    .logo-image{
+        height: 50px;
+    }
 }
 
 /* Floating hamburger fallback (mobile only, shown when header is hidden) */
